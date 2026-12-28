@@ -1,6 +1,6 @@
 # MisVideoQA
 
-This repository provides the code and resources for **MisVideoQA** and **MisAgent**.
+This repository provides the code and resources for **MisVideoQA**.
 
 ## 📩 Dataset Access
 
